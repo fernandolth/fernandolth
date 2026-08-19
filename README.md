@@ -20,8 +20,15 @@ Atualmente estou focado em aprimorar minha lógica de programação, desenvolver
 
 ###  Programação
 -  Python
--  Java — conhecimentos básicos
-
+-  Java
+-  JavaScript
+-  CSS
+-  HTMS
+-  C
+-  C++
+-  UML
+-  desenvolvimento de IA
+  
 ###  Outros conhecimentos
 -  Excel e Pacote Office
 -  Lógica de programação
