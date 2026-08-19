@@ -1,16 +1,62 @@
-## Hi there 👋
+## 👨‍💻 Olá, eu sou Fernando Leal!
 
-<!--
-**fernandolth/fernandolth** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante de Ciência da Computação  
+💻 Desenvolvedor em formação  
+🚀 Interessado em programação, tecnologia e desenvolvimento de sistemas
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧑‍💻 Sobre mim
+
+Sou estudante de **Ciência da Computação** e atualmente estou no **2º semestre** da graduação.
+
+Tenho interesse em desenvolvimento de software e venho colocando meus conhecimentos em prática através de projetos acadêmicos e pessoais.
+
+Atualmente estou focado em aprimorar minha lógica de programação, desenvolver aplicações e aprender novas tecnologias.
+
+---
+
+## 🛠️ Tecnologias e conhecimentos
+
+### 💻 Programação
+- 🐍 Python
+- ☕ Java — conhecimentos básicos
+
+### 🗄️ Outros conhecimentos
+- 📊 Excel e Pacote Office
+- 🧩 Lógica de programação
+- 🖥️ Desenvolvimento de aplicações
+- 📚 Engenharia de Software
+
+---
+
+## 🚀 Projetos
+
+Aqui você pode encontrar alguns dos projetos que desenvolvi durante minha jornada na programação.
+
+🔹 **Sistema de Estacionamento**  
+Sistema desenvolvido em Python para gerenciamento de estacionamento.
+
+🔹 **Projetos Acadêmicos**  
+Projetos desenvolvidos durante minha graduação em Ciência da Computação.
+
+---
+
+## 🎯 Atualmente
+
+🌱 Aprendendo e aprimorando meus conhecimentos em programação  
+💡 Criando projetos para colocar meus conhecimentos em prática  
+📚 Estudando novas tecnologias  
+🔎 Buscando uma oportunidade de estágio em Tecnologia
+
+---
+
+## 📫 Contato
+
+📧 E-mail: fernandolealth@gmail.com
+
+💼 LinkedIn: www.linkedin.com/in/fernando-leal-thomazini-4a30a0379
+
+🐙 GitHub: https://github.com/fernandolth
+
+---
