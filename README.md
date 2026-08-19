@@ -1,8 +1,8 @@
-## 👨‍💻 Olá, eu sou Fernando Leal!
+## Olá, eu sou Fernando Leal!
 
-🎓 Estudante de Ciência da Computação  
-💻 Desenvolvedor em formação  
-🚀 Interessado em programação, tecnologia e desenvolvimento de sistemas
+Estudante de Ciência da Computação  
+Desenvolvedor em formação  
+Interessado em programação, tecnologia e desenvolvimento de sistemas
 
 ---
 
@@ -16,21 +16,21 @@ Atualmente estou focado em aprimorar minha lógica de programação, desenvolver
 
 ---
 
-## 🛠️ Tecnologias e conhecimentos
+## Tecnologias e conhecimentos
 
-### 💻 Programação
-- 🐍 Python
-- ☕ Java — conhecimentos básicos
+###  Programação
+-  Python
+-  Java — conhecimentos básicos
 
-### 🗄️ Outros conhecimentos
-- 📊 Excel e Pacote Office
-- 🧩 Lógica de programação
-- 🖥️ Desenvolvimento de aplicações
-- 📚 Engenharia de Software
+###  Outros conhecimentos
+-  Excel e Pacote Office
+-  Lógica de programação
+-  Desenvolvimento de aplicações
+-  Engenharia de Software
 
 ---
 
-## 🚀 Projetos
+##  Projetos
 
 Aqui você pode encontrar alguns dos projetos que desenvolvi durante minha jornada na programação.
 
@@ -42,16 +42,16 @@ Projetos desenvolvidos durante minha graduação em Ciência da Computação.
 
 ---
 
-## 🎯 Atualmente
+##  Atualmente
 
-🌱 Aprendendo e aprimorando meus conhecimentos em programação  
-💡 Criando projetos para colocar meus conhecimentos em prática  
-📚 Estudando novas tecnologias  
-🔎 Buscando uma oportunidade de estágio em Tecnologia
+ Aprendendo e aprimorando meus conhecimentos em programação  
+ Criando projetos para colocar meus conhecimentos em prática  
+ Estudando novas tecnologias  
+ Buscando uma oportunidade de estágio em Tecnologia
 
 ---
 
-## 📫 Contato
+##  Contato
 
 📧 E-mail: fernandolealth@gmail.com
 
