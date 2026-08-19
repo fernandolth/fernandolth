@@ -2,7 +2,7 @@
 
 Estudante de Ciência da Computação  
 Desenvolvedor em formação  
-Interessado em programação, tecnologia e desenvolvimento de sistemas
+Interessado em programação, tecnologia, desenvolvimento de sistemas, desenvolvimento de IA e Cybersegurança
 
 ---
 
