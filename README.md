@@ -8,7 +8,7 @@
 
 <br>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=850&lines=Inicializando+FernandoOS...;Bem-vindo+%C3%A0+minha+interface+do+GitHub.;Estudante+de+Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o+%7C+2%C2%BA+Semestre;Python+%7C+Java+%7C+JavaScript+%7C+C+%2F+C%2B%2B;Interesse+em+IA+e+Cyberseguran%C3%A7a;Status+do+Sistema%3A+ONLINE+%E2%9C%93" alt="Animação de digitação"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=850&lines=Inicializando+Fernando...;Bem-vindo+%C3%A0+minha+interface+do+GitHub.;Estudante+de+Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o+%7C+2%C2%BA+Semestre;Python+%7C+Java+%7C+JavaScript+%7C+C+%2F+C%2B%2B;Interesse+em+IA+e+Cyberseguran%C3%A7a;Status+do+Sistema%3A+ONLINE+%E2%9C%93" alt="Animação de digitação"/>
 
 <br>
 
